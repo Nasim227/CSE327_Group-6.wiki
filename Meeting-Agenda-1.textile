@@ -16,7 +16,9 @@ the team will use in the project.
 General Items
 =============
 * Created a Trello board for this project and team. Actions
-and other details will be posted there. Columns used need to be
+and other det
+[Meeting Agenda 1.docx](https://github.com/user-attachments/files/22865677/Meeting.Agenda.1.docx)
+ails will be posted there. Columns used need to be
 decided.
 * Created a workspace in Slack project to track the time the team
 uses. We need to decide when to create channels
