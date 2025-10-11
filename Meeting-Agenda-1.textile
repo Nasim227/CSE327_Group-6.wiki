@@ -1,10 +1,12 @@
 *Meeting Agenda*
 Date/Location: 11-October-2025 at 10:05 in Discord channel
+
 *Information Updates/Reminders*
 =============================
 * The next 8-10 weeks, we are going to work on a project.
 * Everyone should be able to use Github, Github wiki’s, Trello, Discord.
-Decisions Needed
+
+*Decisions Needed*
 ================
 * Decision about the project topic.
 * Decision about the programming language that the team will use
@@ -13,12 +15,11 @@ in the project.
 the team will use in the project.
 * Decision about who will research on the coding standards.
 * Decision about who will research on the documentation tools.
-General Items
+
+*General Items*
 =============
 * Created a Trello board for this project and team. Actions
-and other det
-[Meeting Agenda 1.docx](https://github.com/user-attachments/files/22865677/Meeting.Agenda.1.docx)
-ails will be posted there. Columns used need to be
+and other details will be posted there. Columns used need to be
 decided.
 * Created a workspace in Slack project to track the time the team
 uses. We need to decide when to create channels
