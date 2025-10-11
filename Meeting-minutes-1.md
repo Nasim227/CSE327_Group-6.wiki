@@ -18,8 +18,8 @@ Actions
 2. Created GitHub repo
 3. Created Trello board
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
+| Action | Allocated team member(s) | Deadline |
+| --- | --- | --- |
+| Complete SRS | Nasim, Makki | 17/10/2025 |
 | git diff | Show file differences that haven't been staged |
  
