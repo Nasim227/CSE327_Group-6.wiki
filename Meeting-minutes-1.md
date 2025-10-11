@@ -21,5 +21,6 @@ Actions
 | Action | Allocated team member(s) | Deadline |
 | --- | --- | --- |
 | Complete SRS | Nasim, Makki | 17/10/2025 |
-| git diff | Show file differences that haven't been staged |
+| Research on Coding standard | Nasim | 16/10/2025 |
+| Research on Documentation tools  | Makki | 16/10/2025 |
  
