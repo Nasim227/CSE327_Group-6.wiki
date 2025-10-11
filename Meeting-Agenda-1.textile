@@ -1,6 +1,6 @@
-Meeting Agenda
+*Meeting Agenda*
 Date/Location: 11-October-2025 at 10:05 in Discord channel
-Information Updates/Reminders
+*Information Updates/Reminders*
 =============================
 * The next 8-10 weeks, we are going to work on a project.
 * Everyone should be able to use Github, Github wiki’s, Trello, Discord.
