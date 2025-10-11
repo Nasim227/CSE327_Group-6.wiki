@@ -2,7 +2,7 @@
 Date/Location: 11-10-2025, Discord
 Attendees: Md. Nasim Ahmed(Nasim), Makki Ammer Sakib(Makki)
 
-Start Time: 10:05 
+Start Time: 10:05,
 End Time: 11:11
  
 Decisions 
