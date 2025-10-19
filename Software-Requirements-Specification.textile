@@ -4,7 +4,7 @@ North South University
 Department of Electrical and Computer Engineering
 Project Name
 Clothing Store Management System
-(Software Requirements Specification)
+*(Software Requirements Specification)*
 _____________________________________________________________________
 Course Name: Software Engineering
 Course Code: CSE 327
@@ -25,79 +25,96 @@ North South University, Dhaka
 
 Contents
 
-1.  Introduction                                                                                                                               2
+*1.  Introduction*                                                                                                                               2
      1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
      1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
      1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
      1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. .  . . . . . . . . . .. . . . . . . 4
      1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . .. . . . . . . 5
 
-2.  Overall Description                                                                                                                   6
+*2.  Overall Description  *                                                                                                                 6
      2.1 User Classes and Characteristics . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
      2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . 7
      2.3 Operating Environment . . . . . . . . . . . . . . . . .  . . . . . . .. . . . .. . . . . . . . . . . . . . . . . . . . . . . 8
      2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . .  . . .. . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . 9
      2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  11
  
-3.  Requirements                                                                                                                           12
+*3.  Requirements*                                                                                                                           12
       3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . .  7
      3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. .  . . . .  . 9
 
 
 
-1. Introduction
-1.1 Purpose
+*1. Introduction*
+
+*1.1 Purpose*
 This document describes the software requirements for the Online Clothing Brand Management System, a web-based platform built to make managing a clothing business easier and more efficient. The system helps store owners organize their products, track stock, process orders, and generate invoices, while giving customers a smooth and enjoyable shopping experience.
+
 With this platform, customers can browse the latest collections, filter clothes by style or brand, and complete secure purchases — all from one place. For the business, it reduces manual work, minimizes errors, and keeps sales and inventory data organized in real time.
+
 The main goal of this project is to bring modern digital convenience to clothing retailers and shoppers alike. This document outlines what the system will do, what’s expected from it, and how it will help both customers and store owners manage clothing sales with speed, accuracy, and style.
 
-1.2 Intended Audience
+*1.2 Intended Audience*
 This Software Requirements Specification (SRS) is written for everyone involved in the planning, development, and operation of the Online Clothing Brand Management System. Each group will use this document differently:
-•	Administrators: To understand how to manage inventory, user accounts, and sales reports.
-•	Developers: To design and implement the technical features and ensure system functionality.
-•	Project Managers: To track progress, ensure requirements are met, and align development with business goals.
-•	Quality Assurance (QA) Engineers: To test and confirm that every function works as described.
-•	Marketing and Sales Teams: To understand product scope, customer interactions, and promotional opportunities.
-•	End Users (Customers): To get a clear idea of what the system will offer and how it improves their shopping experience.
-•	Investors or Stakeholders: To evaluate how the system supports business growth and scalability.
+
+•Administrators: To understand how to manage inventory, user accounts, and sales reports.
+•Developers: To design and implement the technical features and ensure system functionality.
+•Project Managers: To track progress, ensure requirements are met, and align development with business goals.
+•Quality Assurance (QA) Engineers: To test and confirm that every function works as described.
+•Marketing and Sales Teams: To understand product scope, customer interactions, and promotional opportunities.
+•End Users (Customers): To get a clear idea of what the system will offer and how it improves their shopping experience.
+•Investors or Stakeholders: To evaluate how the system supports business growth and scalability.
+
 By addressing each group’s needs, this document builds a shared understanding of the system’s purpose, scope, and benefits.
 
-1.3 Intended Use
+*1.3 Intended Use*
 The SRS will serve as a guideline for both development and decision-making throughout the system’s lifecycle.
+
 Here’s how different audiences can use it:
-•	Developers and Designers: As a technical roadmap for system functionality, features, and performance standards.
-•	Project Managers: As a baseline for planning, tracking deliverables, and ensuring timely completion.
-•	Administrators: As a reference for maintaining product catalogs, managing orders, and ensuring smooth operation.
-•	Testers and QA Engineers: To create test cases and verify that the finished product matches requirements.
-•	Stakeholders: To confirm that the final system aligns with business objectives and customer expectations.
+•Developers and Designers: As a technical roadmap for system functionality, features, and performance standards.
+•Project Managers: As a baseline for planning, tracking deliverables, and ensuring timely completion.
+•Administrators: As a reference for maintaining product catalogs, managing orders, and ensuring smooth operation.
+•Testers and QA Engineers: To create test cases and verify that the finished product matches requirements.
+•Stakeholders: To confirm that the final system aligns with business objectives and customer expectations.
+
 In short, this document ensures everyone — from technical teams to business partners — stays on the same page during the project.
 
-1.4 Product Scope
+*1.4 Product Scope*
 The Online Clothing Brand Management System is a digital platform designed to simplify and enhance how clothing brands operate and interact with customers. It functions as a complete e-commerce and management solution where customers can explore collections, customize purchases, and shop online, while administrators can manage inventory, orders, and promotions through an integrated backend.
-1.4.1 Purpose
+
+*1.4.1 Purpose*
 The system’s main purpose is to digitalize clothing business operations — from product uploads to order tracking — and to deliver a fast, secure, and visually appealing online shopping experience.
-1.4.2 Benefits and Objectives
-•	Simplify Management: Streamline product uploads, stock updates, and sales tracking.
-•	Enhance Customer Experience: Make browsing, filtering, and purchasing simple and enjoyable.
-•	Increase Sales: Enable promotions, personalized recommendations, and seasonal campaigns.
-•	Build Brand Trust: Offer transparency in orders, deliveries, and return processes.
-•	Support Growth: Provide scalability for expanding catalogs and higher user traffic.
-1.4.3 Alignment with Business Goals
+
+*1.4.2 Benefits and Objectives*
+
+•Simplify Management: Streamline product uploads, stock updates, and sales tracking.
+•Enhance Customer Experience: Make browsing, filtering, and purchasing simple and enjoyable.
+•Increase Sales: Enable promotions, personalized recommendations, and seasonal campaigns.
+•Build Brand Trust: Offer transparency in orders, deliveries, and return processes.
+•Support Growth: Provide scalability for expanding catalogs and higher user traffic.
+
+*1.4.3 Alignment with Business Goals*
 The system supports the brand’s goal of modernizing retail through technology, building stronger online presence, and reaching a wider audience with minimal operational hassle.
-1.4.4 Relation to Business Strategies
+
+*1.4.4 Relation to Business Strategies*
 By implementing this platform, the business can expand into e-commerce, improve customer engagement, and gain insights from data analytics — all while maintaining the unique identity and style of the clothing brand.
 
-1.5 Risk Definition
+*1.5 Risk Definition*
 While developing and operating the Online Clothing Brand Management System, certain risks may arise that could affect the system’s performance, user experience, and overall business outcomes. This section identifies and explains the most likely risks.
-1.5.1 User Inactivity
+
+*1.5.1 User Inactivity*
 There is a risk that users, both customers and administrators, may not engage with the system regularly. Low customer activity could reduce sales, while lack of administrative monitoring could lead to outdated product listings or delayed order processing.
-1.5.2 System Overload
+
+*1.5.2 System Overload*
 During promotional seasons or flash sales, a sudden spike in visitors may slow down the system or cause temporary outages if server capacity is exceeded.
-1.5.3 Communication Gaps
+
+*1.5.3 Communication Gaps*
 Miscommunication among development, design, and marketing teams could lead to inconsistent features or unclear product listings, affecting both functionality and user experience.
-1.5.4 Data Breach or Security Threats
+
+*1.5.4 Data Breach or Security Threats*
 Since the system handles sensitive customer information (like addresses, payment details, and login credentials), any security vulnerability or data breach could compromise trust and damage the brand’s reputation.
-1.5.5 Maintenance and Scalability Challenges
+
+*1.5.5 Maintenance and Scalability Challenges*
 As the customer base grows, technical updates and scaling may require additional resources, which could temporarily impact system performance.
 
 
