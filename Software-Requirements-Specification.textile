@@ -13,7 +13,6 @@ Group: 06
 Git Repository: https://github.com/Nasim227/CSE327_Group-6
 
 | Serial Number | Full Name | ID |
-| --- | --- | --- |
 | 01 | Md. Nasim Ahmed | 2232936042 |
 | 02 | Makki Ammer Sakib | 2231687642 |
 | 03 | Fahim Muntasir | 2221277042 |
