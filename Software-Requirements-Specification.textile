@@ -208,30 +208,30 @@ The system is designed to meet the expectations of both customers and administra
 *2.3 Operating Environment*
 
 *2.3.1 Hardware Platform*
-• Desktops or Laptops: Minimum Intel Core i3 processor, 4GB RAM, 256GB SSD.
-• Smartphones/Tablets: Android 9.0+ or iOS 13+ for mobile access.
+• Desktops or Laptops: Minimum Intel Core i3 processor, 4GB RAM, 256GB SSD
+• Smartphones/Tablets: Android 9.0+ or iOS 13+ for mobile access
 
 <br>
 *2.3.2 Operating System Compatibility*
-• Windows 10/11, macOS (Catalina or later), Linux (Ubuntu 20.04+).
-• Mobile: Android and iOS supported browsers.
+• Windows 10/11, macOS , Linux
+• Mobile: Android and iOS supported browsers
 
 <br>
 *2.3.3 Software Components*
-• Frontend: HTML5, CSS3, JavaScript (with frameworks like React or Vue).
-• Backend: PHP or Node.js for server-side logic.
-• Database: MySQL or MongoDB for storing product, order, and user data.
-• Server: Hosted on a cloud platform (e.g., AWS, Azure, or Localhost for testing).
+• Frontend: HTML, CSS/tailwindCSS
+• Backend: PHP(Laravel)
+• Database: MySQL for storing product, order, and user data
+• Server: Hosted on a cloud platform (e.g., AWS, Azure, or Localhost for testing)
 
 <br>
 *2.3.4 Network Requirements*
-• Stable internet connection (minimum 5 Mbps).
-• Supports both Wi-Fi and mobile data access for seamless browsing.
+• Stable internet connection
+• Supports both Wi-Fi and mobile data access for seamless browsing
 
 <br>
 *2.3.5 Security Considerations*
-• SSL encryption for secure transactions.
-• Regular backups and password-protected admin access.
+• SSL encryption for secure transactions
+• Regular backups and password-protected admin access
 • Role-based access control for different user levels (admin, staff, customer).
 
 <br>
@@ -261,7 +261,7 @@ The development and deployment of the Online Clothing Brand Management System ma
 
 <br>
 *2.4.5 Resource Constraints*
-• Availability of skilled developers and testers familiar with web technologies like PHP, MySQL, and JavaScript.
+• Availability of skilled developers and testers familiar with web technologies like PHP, MySQL, and CSS
 • Limited hardware resources for testing high-traffic simulations may restrict full-scale performance evaluation before deployment.
 
 <br>
