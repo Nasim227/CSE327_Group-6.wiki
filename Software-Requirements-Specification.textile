@@ -294,3 +294,33 @@ The hosting environment will support regular system updates, backups, and securi
 <br>
 <br>
 <br>
+*3. Requirements*
+
+*3.1 Functional requirements* 
+*3.1.1 Filter Products*
+ As a user, I want to filter products based on category, price, and brand so that I can quickly find the items that best match my needs and budget. The system should make it simple for me to narrow down my options and view only the products that fit my selected preferences.
+
+*Success:*
+• When the user selects filter options (e.g., category, price range, or brand), the system instantly updates the product list to show only the matching items. 
+• The user can apply multiple filters at once to refine the results even further. 
+• A “Clear Filters” option is available, allowing the user to easily return to the full product list. 
+
+*Failure:* 
+• If no products meet the selected filters, the system displays a friendly “No products found” message with an option to adjust or remove filters. 
+• If filters fail to load due to a network or system issue, the user is notified and advised to try again later. 
+
+<br>
+*3.1.2 Search Products* 
+As a user, I want to search for products by typing keywords so that I can easily find what I’m looking for, even if I don’t remember the full product name. The search feature should be flexible enough to show results even when only part of a word or a single alphabet matches a product name or description.
+ 
+*Success: *
+• As the user types, the system automatically shows all relevant products whose names, categories, or brands contain the entered letters or words. 
+• The search works in real time, instantly updating results as the user types. 
+• The user can click any result to open the product details page.
+ 
+*Failure:* 
+• If no products match the entered text, the system displays a message such as “No matching products found” and suggests checking the spelling or trying another word. 
+• If the search function experiences a technical issue, the system shows an error message and prompts the user to refresh the page or try again later.
+
+<br>
+
