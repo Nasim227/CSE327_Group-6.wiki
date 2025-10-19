@@ -1,10 +1,7 @@
- 
-
 North South University
 Department of Electrical and Computer Engineering
 Project Name
 Clothing Store Management System
-*(Software Requirements Specification)*
 _____________________________________________________________________
 Course Name: Software Engineering
 Course Code: CSE 327
@@ -25,23 +22,23 @@ North South University, Dhaka
 
 *Contents*
 
-*1.  Introduction* ...............................................................................................................................2
-     1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
-     1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
-     1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-     1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. .  . . . . . . . . . .. . . . . . . 4
-     1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . .. . . . . . . 5
+*1.  Introduction* ...............................................................................................................................    2
+     1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
+     1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
+     1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+     1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. .  . . . . . . . . . .. . . . . . . . . . .  4
+     1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . .. . . . . . . . . . .  5
 
-*2.  Overall Description* .......................................................................................................................6
-     2.1 User Classes and Characteristics . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-     2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . 7
-     2.3 Operating Environment . . . . . . . . . . . . . . . . .  . . . . . . .. . . . .. . . . . . . . . . . . . . . . . . . . . . . 8
-     2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . .  . . .. . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . 9
-     2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  11
+*2.  Overall Description* ............................................................................................................................6
+     2.1 User Classes and Characteristics . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  6
+     2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+     2.3 Operating Environment . . . . . . . . . . . . . . . . .  . . . . . . .. . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+     2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . .  . . .. . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . 9
+     2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
  
-*3.  Requirements* .......................................................................................................................... 12
-      3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . .  7
-     3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. .  . . . .  . 9
+*3.  Requirements* ................................................................................................................................. 12
+      3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . 12
+     3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. .  . . . .  . . . . . . . . . .  14 
 
 
 
@@ -57,13 +54,13 @@ The main goal of this project is to bring modern digital convenience to clothing
 *1.2 Intended Audience*
 This Software Requirements Specification (SRS) is written for everyone involved in the planning, development, and operation of the Online Clothing Brand Management System. Each group will use this document differently:
 
-•Administrators: To understand how to manage inventory, user accounts, and sales reports.
-•Developers: To design and implement the technical features and ensure system functionality.
-•Project Managers: To track progress, ensure requirements are met, and align development with business goals.
-•Quality Assurance (QA) Engineers: To test and confirm that every function works as described.
-•Marketing and Sales Teams: To understand product scope, customer interactions, and promotional opportunities.
-•End Users (Customers): To get a clear idea of what the system will offer and how it improves their shopping experience.
-•Investors or Stakeholders: To evaluate how the system supports business growth and scalability.
+• Administrators: To understand how to manage inventory, user accounts, and sales reports.
+• Developers: To design and implement the technical features and ensure system functionality.
+• Project Managers: To track progress, ensure requirements are met, and align development with business goals.
+• Quality Assurance (QA) Engineers: To test and confirm that every function works as described.
+• Marketing and Sales Teams: To understand product scope, customer interactions, and promotional opportunities.
+• End Users (Customers): To get a clear idea of what the system will offer and how it improves their shopping experience.
+• Investors or Stakeholders: To evaluate how the system supports business growth and scalability.
 
 By addressing each group’s needs, this document builds a shared understanding of the system’s purpose, scope, and benefits.
 
@@ -71,11 +68,11 @@ By addressing each group’s needs, this document builds a shared understanding 
 The SRS will serve as a guideline for both development and decision-making throughout the system’s lifecycle.
 
 Here’s how different audiences can use it:
-•Developers and Designers: As a technical roadmap for system functionality, features, and performance standards.
-•Project Managers: As a baseline for planning, tracking deliverables, and ensuring timely completion.
-•Administrators: As a reference for maintaining product catalogs, managing orders, and ensuring smooth operation.
-•Testers and QA Engineers: To create test cases and verify that the finished product matches requirements.
-•Stakeholders: To confirm that the final system aligns with business objectives and customer expectations.
+• Developers and Designers: As a technical roadmap for system functionality, features, and performance standards.
+• Project Managers: As a baseline for planning, tracking deliverables, and ensuring timely completion.
+• Administrators: As a reference for maintaining product catalogs, managing orders, and ensuring smooth operation.
+• Testers and QA Engineers: To create test cases and verify that the finished product matches requirements.
+• Stakeholders: To confirm that the final system aligns with business objectives and customer expectations.
 
 In short, this document ensures everyone — from technical teams to business partners — stays on the same page during the project.
 
@@ -87,11 +84,11 @@ The system’s main purpose is to digitalize clothing business operations — fr
 
 *1.4.2 Benefits and Objectives*
 
-•Simplify Management: Streamline product uploads, stock updates, and sales tracking.
-•Enhance Customer Experience: Make browsing, filtering, and purchasing simple and enjoyable.
-•Increase Sales: Enable promotions, personalized recommendations, and seasonal campaigns.
-•Build Brand Trust: Offer transparency in orders, deliveries, and return processes.
-•Support Growth: Provide scalability for expanding catalogs and higher user traffic.
+• Simplify Management: Streamline product uploads, stock updates, and sales tracking.
+• Enhance Customer Experience: Make browsing, filtering, and purchasing simple and enjoyable.
+• Increase Sales: Enable promotions, personalized recommendations, and seasonal campaigns.
+• Build Brand Trust: Offer transparency in orders, deliveries, and return processes.
+• Support Growth: Provide scalability for expanding catalogs and higher user traffic.
 
 *1.4.3 Alignment with Business Goals*
 The system supports the brand’s goal of modernizing retail through technology, building stronger online presence, and reaching a wider audience with minimal operational hassle.
@@ -119,120 +116,140 @@ As the customer base grows, technical updates and scaling may require additional
 
 
 
+*Chapter 2: Overall Description*
 
-Chapter 2: Overall Description
-2.1 User Classes and Characteristics
+*2.1 User Classes and Characteristics*
 The Online Clothing Brand Management System serves different types of users, each with unique needs and responsibilities. Identifying these user classes ensures that the platform is functional, easy to use, and aligned with business goals.
-2.1.1 Customers
+
+*2.1.1 Customers*
 Characteristics:
-•	Browse and search for clothing items based on categories, styles, or price range.
-•	View detailed product descriptions, images, and size guides.
-•	Add items to the cart, place orders, and make secure payments.
-•	Track their order status and request returns or exchanges if needed.
-•	Leave reviews and ratings to share their shopping experience.
+• Browse and search for clothing items based on categories, styles, or price range.
+• View detailed product descriptions, images, and size guides.
+• Add items to the cart, place orders, and make secure payments.
+• Track their order status and request returns or exchanges if needed.
+• Leave reviews and ratings to share their shopping experience.
+ 
 Customers expect a smooth, responsive, and visually appealing interface that makes online shopping quick and enjoyable.
 
-2.1.2 Administrators (Store Managers)
+*2.1.2 Administrators (Store Managers)*
 Characteristics:
-•	Manage product listings (add, edit, or remove items).
-•	Monitor stock levels, sales reports, and order histories.
-•	Handle customer issues such as refunds, exchanges, and complaints.
-•	Manage promotional campaigns, discount codes, and featured products.
-•	Ensure data accuracy, oversee system performance, and coordinate updates.
+• Manage product listings (add, edit, or remove items).
+• Monitor stock levels, sales reports, and order histories.
+• Handle customer issues such as refunds, exchanges, and complaints.
+• Manage promotional campaigns, discount codes, and featured products.
+• Ensure data accuracy, oversee system performance, and coordinate updates.
+
 Administrators require a secure and intuitive backend system that allows them to handle all management tasks efficiently.
-2.1.3 Delivery & Support Staff
+
+*2.1.3 Delivery & Support Staff*
 Characteristics:
-•	Access delivery schedules and order details for fulfillment.
-•	Update order statuses once shipments are processed or delivered.
-•	Handle customer queries and complaints regarding deliveries.
+• Access delivery schedules and order details for fulfillment.
+• Update order statuses once shipments are processed or delivered.
+• Handle customer queries and complaints regarding deliveries.
+
 These users need limited but reliable access to the system, ensuring real-time updates and communication with administrators and customers.
 
-2.1.4 Developers and Maintenance Team
+*2.1.4 Developers and Maintenance Team*
 Characteristics:
-•	Responsible for maintaining the system’s performance, security, and updates.
-•	Implement new features and fix technical issues as required.
-•	Ensure compatibility with browsers, devices, and payment gateways.
+• Responsible for maintaining the system’s performance, security, and updates.
+• Implement new features and fix technical issues as required.
+• Ensure compatibility with browsers, devices, and payment gateways.
+
 They require access to the system’s backend codebase, server, and database for continuous improvement and scalability.
 
-2.2 User Needs
+*2.2 User Needs*
 The system is designed to meet the expectations of both customers and administrators, ensuring a balance between usability, performance, and management control.
-2.2.1 Customer Needs
-•	Seamless Browsing: Ability to explore collections easily using filters (size, color, brand, price).
-•	Quick Checkout: Fast and secure purchase process with minimal steps.
-•	Order Tracking: Real-time updates on order status and delivery.
-•	Return/Exchange Options: Easy process for returns, refunds, or exchanges.
-•	Personalized Experience: Product recommendations based on browsing history or preferences.
 
-2.2.2 Administrator Needs
-•	Product Management: Tools to add, update, or remove clothing items efficiently.
-•	Order Control: Ability to monitor all incoming, ongoing, and completed orders.
-•	Inventory Management: Automated stock alerts and restock tracking.
-•	Customer Insights: Access to reports and analytics to understand buying trends.
-•	Marketing Control: Features to create offers, banners, and promotional discounts.
+*2.2.1 Customer Needs*
+• Seamless Browsing: Ability to explore collections easily using filters (size, color, brand, price).
+• Quick Checkout: Fast and secure purchase process with minimal steps.
+• Order Tracking: Real-time updates on order status and delivery.
+• Return/Exchange Options: Easy process for returns, refunds, or exchanges.
+• Personalized Experience: Product recommendations based on browsing history or preferences.
 
-2.2.3 General User Needs
-•	Security: Protection of all user data, including login credentials and payment details.
-•	Performance: Fast loading time and reliable performance across devices.
-•	Mobile Compatibility: Fully responsive design for mobile and tablet users.
-•	Notifications: Real-time updates via email or dashboard alerts.
-•	Accessibility: Simple navigation for users with varying technical knowledge.
+*2.2.2 Administrator Needs*
+• Product Management: Tools to add, update, or remove clothing items efficiently.
+• Order Control: Ability to monitor all incoming, ongoing, and completed orders.
+• Inventory Management: Automated stock alerts and restock tracking.
+• Customer Insights: Access to reports and analytics to understand buying trends.
+• Marketing Control: Features to create offers, banners, and promotional discounts.
 
-2.3 Operating Environment
-2.3.1 Hardware Platform
-•	Desktops or Laptops: Minimum Intel Core i3 processor, 4GB RAM, 256GB SSD.
-•	Smartphones/Tablets: Android 9.0+ or iOS 13+ for mobile access.
+*2.2.3 General User Needs*
+• Security: Protection of all user data, including login credentials and payment details.
+• Performance: Fast loading time and reliable performance across devices.
+• Mobile Compatibility: Fully responsive design for mobile and tablet users.
+• Notifications: Real-time updates via email or dashboard alerts.
+• Accessibility: Simple navigation for users with varying technical knowledge.
 
-2.3.2 Operating System Compatibility
-•	Windows 10/11, macOS (Catalina or later), Linux (Ubuntu 20.04+).
-•	Mobile: Android and iOS supported browsers.
+*2.3 Operating Environment*
 
-2.3.3 Software Components
-•	Frontend: HTML5, CSS3, JavaScript (with frameworks like React or Vue).
-•	Backend: PHP or Node.js for server-side logic.
-•	Database: MySQL or MongoDB for storing product, order, and user data.
-•	Server: Hosted on a cloud platform (e.g., AWS, Azure, or Localhost for testing).
+*2.3.1 Hardware Platform*
+• Desktops or Laptops: Minimum Intel Core i3 processor, 4GB RAM, 256GB SSD.
+• Smartphones/Tablets: Android 9.0+ or iOS 13+ for mobile access.
 
-2.3.4 Network Requirements
-•	Stable internet connection (minimum 5 Mbps).
-•	Supports both Wi-Fi and mobile data access for seamless browsing.
+*2.3.2 Operating System Compatibility*
+• Windows 10/11, macOS (Catalina or later), Linux (Ubuntu 20.04+).
+• Mobile: Android and iOS supported browsers.
 
-2.3.5 Security Considerations
-•	SSL encryption for secure transactions.
-•	Regular backups and password-protected admin access.
-•	Role-based access control for different user levels (admin, staff, customer).
+*2.3.3 Software Components*
+• Frontend: HTML5, CSS3, JavaScript (with frameworks like React or Vue).
+• Backend: PHP or Node.js for server-side logic.
+• Database: MySQL or MongoDB for storing product, order, and user data.
+• Server: Hosted on a cloud platform (e.g., AWS, Azure, or Localhost for testing).
 
-2.4 Constraints
+*2.3.4 Network Requirements*
+• Stable internet connection (minimum 5 Mbps).
+• Supports both Wi-Fi and mobile data access for seamless browsing.
+
+*2.3.5 Security Considerations*
+• SSL encryption for secure transactions.
+• Regular backups and password-protected admin access.
+• Role-based access control for different user levels (admin, staff, customer).
+
+*2.4 Constraints*
 The development and deployment of the Online Clothing Brand Management System may face several constraints that could affect its performance, delivery, or maintenance. These limitations are outlined below:
-2.4.1 Technical Constraints
-•	The system depends on a stable internet connection and a reliable hosting server.
-•	It must support multiple devices (desktop, tablet, mobile) without performance issues.
-•	Compatibility with popular browsers such as Google Chrome, Microsoft Edge, Safari, and Mozilla Firefox must be maintained.
-•	Integration with secure payment gateways (e.g., SSLCommerz, Bkash, Nagad) requires compliance with their API policies.
-2.4.2 Time Constraints
-•	Development should be completed within the planned project timeline, including design, implementation, and testing phases.
-•	Future feature expansions, like mobile app versions or AI-based recommendations, may be deferred to later iterations to meet launch deadlines.
-2.4.3 Budget Constraints
-•	Limited resources may affect the inclusion of certain premium features (e.g., live chatbot or automated analytics).
-•	Cloud hosting and maintenance costs must remain within the allocated budget.
-2.4.4 Regulatory and Compliance Constraints
-•	The system must comply with data protection and privacy laws, especially regarding customer information and payment data.
-•	All terms, conditions, and refund policies must align with local e-commerce regulations.
-2.4.5 Resource Constraints
-•	Availability of skilled developers and testers familiar with web technologies like PHP, MySQL, and JavaScript.
-•	Limited hardware resources for testing high-traffic simulations may restrict full-scale performance evaluation before deployment.
-2.5 Assumptions
+
+*2.4.1 Technical Constraints*
+• The system depends on a stable internet connection and a reliable hosting server.
+• It must support multiple devices (desktop, tablet, mobile) without performance issues.
+• Compatibility with popular browsers such as Google Chrome, Microsoft Edge, Safari, and Mozilla Firefox must be maintained.
+• Integration with secure payment gateways (e.g., SSLCommerz, Bkash, Nagad) requires compliance with their API policies.
+
+*2.4.2 Time Constraints*
+• Development should be completed within the planned project timeline, including design, implementation, and testing phases.
+• Future feature expansions, like mobile app versions or AI-based recommendations, may be deferred to later iterations to meet launch deadlines.
+
+*2.4.3 Budget Constraints*
+• Limited resources may affect the inclusion of certain premium features (e.g., live chatbot or automated analytics).
+• Cloud hosting and maintenance costs must remain within the allocated budget.
+
+*2.4.4 Regulatory and Compliance Constraints*
+• The system must comply with data protection and privacy laws, especially regarding customer information and payment data.
+• All terms, conditions, and refund policies must align with local e-commerce regulations.
+
+*2.4.5 Resource Constraints*
+• Availability of skilled developers and testers familiar with web technologies like PHP, MySQL, and JavaScript.
+• Limited hardware resources for testing high-traffic simulations may restrict full-scale performance evaluation before deployment.
+
+*2.5 Assumptions*
 The successful implementation of the system relies on several assumptions regarding user behavior, technical environment, and stakeholder collaboration.
-2.5.1 User Participation
+
+*2.5.1 User Participation*
 It is assumed that both customers and administrators will actively use the platform — browsing products, managing orders, and updating inventories regularly.
-2.5.2 User Proficiency
+
+*2.5.2 User Proficiency*
 Users are expected to have basic computer and smartphone knowledge to navigate the website, place orders, and make digital payments without assistance.
-2.5.3 Administrator Responsibility
+
+*2.5.3 Administrator Responsibility*
 Administrators will consistently monitor the website, update product details, and handle customer inquiries to ensure smooth operation and up-to-date information.
-2.5.4 Stable Connectivity
+
+*2.5.4 Stable Connectivity*
 It is assumed that users will have a stable internet connection to interact with the system efficiently and complete transactions without interruption.
-2.5.5 Stakeholder Collaboration
+
+*2.5.5 Stakeholder Collaboration*
 All stakeholders — developers, managers, designers, and marketing teams — will maintain regular communication to ensure the system’s development aligns with business goals.
-2.5.6 Security and Maintenance
+
+*2.5.6 Security and Maintenance*
 The hosting environment will support regular system updates, backups, and security patches to ensure safe, uninterrupted service.
 
 
