@@ -323,4 +323,34 @@ As a user, I want to search for products by typing keywords so that I can easily
 • If the search function experiences a technical issue, the system shows an error message and prompts the user to refresh the page or try again later.
 
 <br>
+*3.1.3 Show Products*
+As a user, I want to view all available T-shirt products so that I can browse and select the ones I like. The system should make it simple for me to explore all the T-shirts, see their details, and decide which ones to buy.
 
+*Success:*
+• The system displays all available T-shirt products with images, names, prices, and short descriptions.
+• The user can click on any product to open a detailed product page showing more information such as size, color, and stock availability.
+• The system automatically updates the product list when new T-shirts are added to the database.
+
+*Failure:* 
+• If the product list cannot be loaded due to a system or network issue, a friendly message like “We’re having trouble loading products. Please try again later.” appears.
+• If there are no T-shirts available, the system displays “No products found.”
+• If any image or product information is missing, a default placeholder and message are shown to maintain consistency.
+
+<br>
+*3.1.3 Show Products*
+As a user, I want to add, view, and manage T-shirts in my shopping cart so that I can keep track of what I plan to buy and make changes before checkout. The system should provide an easy and clear way to handle all cart-related actions.
+
+*Success:*
+• The user can click the “Add to Cart” button to add a product.
+• If the same product is added again, the quantity is updated instead of creating a duplicate entry.
+• A confirmation message appears after successfully adding a product to the cart.
+• The user can view the cart to see all added T-shirts with images, names, prices, quantities, and subtotals.
+• The total price updates automatically when quantities change.
+• The user can increase, decrease, or remove any product from the cart.
+• If the cart is empty, a message such as “Your cart is empty” 
+• The user can proceed to checkout directly from the cart page.
+
+*Failure:* 
+• If the user tries to add a product that is out of stock, the system shows a message like “This item is currently unavailable.”
+• If the server or database fails while adding or updating the cart, the user is shown “We couldn’t update your cart. Please try again.”
+• If product information (like price or stock) changes while the item is in the cart, the cart automatically updates and informs the user before checkout.
