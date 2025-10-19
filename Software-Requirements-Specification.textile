@@ -296,21 +296,46 @@ The hosting environment will support regular system updates, backups, and securi
 <br>
 *3. Requirements*
 
-*3.1 Functional requirements* 
-*3.1.1 Filter Products*
- As a user, I want to filter products based on category, price, and brand so that I can quickly find the items that best match my needs and budget. The system should make it simple for me to narrow down my options and view only the products that fit my selected preferences.
+*3.1 Functional requirements*
+
+*3.1.1 User Registration (Sign Up)*
+As a new visitor, I want to create a personal account so that I can manage my orders, save my details, and access user-specific features.
 
 *Success:*
-• When the user selects filter options (e.g., category, price range, or brand), the system instantly updates the product list to show only the matching items. 
-• The user can apply multiple filters at once to refine the results even further. 
-• A “Clear Filters” option is available, allowing the user to easily return to the full product list. 
+* The user submits the form with a valid, unique email and a password that meets complexity rules.
+* The system creates the account, securely hashes the password, and redirects the user to the login page.
+* A success message like "Account created successfully! Please log in." is displayed.
+
+*Failure:*
+* If the email address is already registered, an inline error message appears with a link to the login page.
+* If the form contains invalid data (e.g., weak password), specific inline errors will detail the required corrections.
+* If the registration process fails due to a server error, a generic error message is displayed, and the user is encouraged to try again later.
+
+*3.1.2 User Authentication (Login)*
+As a registered user, I want to log in so that I can access my account dashboard, view order history, and make purchases.
+
+*Success:*
+* A user with correct credentials is logged in and redirected to their dashboard.
+* If the “Remember Me” option is selected, a persistent token is stored for automatic future logins.
+
+*Failure:*
+* If credentials are incorrect, a generic "Invalid email or password" error is displayed.
+* Upon any failed login attempt, the user remains on the login page to try again.
+
+*3.1.3 Filter Products*
+As a user, I want to filter products based on category, price, and brand so that I can quickly find the items that best match my needs and budget. The system should make it simple for me to narrow down my options and view only the products that fit my selected preferences.
+
+*Success:*
+* When the user selects filter options (e.g., category, price range, or brand), the system instantly updates the product list to show only the matching items.
+* The user can apply multiple filters at once to refine the results even further.
+* A "Clear Filters" option is available, allowing the user to easily return to the full product list.
 
 *Failure:* 
 • If no products meet the selected filters, the system displays a friendly “No products found” message with an option to adjust or remove filters. 
 • If filters fail to load due to a network or system issue, the user is notified and advised to try again later. 
 
 <br>
-*3.1.2 Search Products* 
+*3.1.4 Search Products* 
 As a user, I want to search for products by typing keywords so that I can easily find what I’m looking for, even if I don’t remember the full product name. The search feature should be flexible enough to show results even when only part of a word or a single alphabet matches a product name or description.
  
 *Success:*
@@ -323,7 +348,7 @@ As a user, I want to search for products by typing keywords so that I can easily
 • If the search function experiences a technical issue, the system shows an error message and prompts the user to refresh the page or try again later.
 
 <br>
-*3.1.3 Show Products*
+*3.1.5 Show Products*
 As a user, I want to view all available T-shirt products so that I can browse and select the ones I like. The system should make it simple for me to explore all the T-shirts, see their details, and decide which ones to buy.
 
 *Success:*
@@ -337,7 +362,7 @@ As a user, I want to view all available T-shirt products so that I can browse an
 • If any image or product information is missing, a default placeholder and message are shown to maintain consistency.
 
 <br>
-*3.1.4 Shopping Cart*
+*3.1.6 Shopping Cart*
 As a user, I want to add, view, and manage T-shirts in my shopping cart so that I can keep track of what I plan to buy and make changes before checkout. The system should provide an easy and clear way to handle all cart-related actions.
 
 *Success:*
