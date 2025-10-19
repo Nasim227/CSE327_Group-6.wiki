@@ -55,6 +55,7 @@ With this platform, customers can browse the latest collections, filter clothes 
 
 The main goal of this project is to bring modern digital convenience to clothing retailers and shoppers alike. This document outlines what the system will do, what’s expected from it, and how it will help both customers and store owners manage clothing sales with speed, accuracy, and style.
 
+
 *1.2 Intended Audience*
 This Software Requirements Specification (SRS) is written for everyone involved in the planning, development, and operation of the Online Clothing Brand Management System. Each group will use this document differently:
 
