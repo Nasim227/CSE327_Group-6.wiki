@@ -114,7 +114,6 @@ Since the system handles sensitive customer information (like addresses, payment
 *1.5.5 Maintenance and Scalability Challenges*
 As the customer base grows, technical updates and scaling may require additional resources, which could temporarily impact system performance.
 
-<pre><code></code></pre>
 
 
 *Chapter 2: Overall Description*
@@ -254,3 +253,5 @@ All stakeholders — developers, managers, designers, and marketing teams — wi
 The hosting environment will support regular system updates, backups, and security patches to ensure safe, uninterrupted service.
 
 
+
+***
