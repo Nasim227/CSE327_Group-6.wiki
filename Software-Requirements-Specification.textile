@@ -18,12 +18,12 @@ Serial Number	Full Name	ID
 
 04	Sadman Zaman	2221365642
 
-Supervisor:
+*Supervisor:*
 Dr. Md Musfique Anwar (MMA1)
 Department of Electrical & Computer Engineering
 North South University, Dhaka
 
-Contents
+*Contents*
 
 *1.  Introduction* ...............................................................................................................................2
      1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
