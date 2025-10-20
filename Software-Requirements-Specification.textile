@@ -392,25 +392,31 @@ As a user, I want to add, view, and manage T-shirts in my shopping cart so that 
 • All user actions — such as clicking buttons, loading pages, or submitting forms — should respond within 2 to 3 seconds to keep the experience fast and smooth.
 • During busy hours, the platform should remain stable and be able to support up to 20% more users without any noticeable drop in performance.
 
+<br>
 *3.2.2 Security Requirements*
 • The system must ensure that all user data is kept safe and protected. 
 • Sensitive information, such as passwords, NID images, and payment details, should be encrypted both when stored and when being transmitted.
 • A secure authentication process, preferably with multi-factor verification, must be used to prevent unauthorized access.
 • Regular users can add or view data but are not allowed to edit or delete existing records, ensuring data integrity and safety at all times.
 
+<br>
 *3.2.3 Error Handling*
 • The system should be able to detect and manage errors — both expected and unexpected — without losing important data.
 • If something goes wrong, it should display a clear message to the user and recover automatically whenever possible.
 • All errors should be recorded in system logs so that developers can review and fix them quickly, minimizing downtime and inconvenience.
 
+<br>
 *3.2.4 Safety Requirements*
 • The system must operate safely and should never cause harm or risk to its users.
 • All user information must remain confidential, and the system should prevent any misuse or unauthorized sharing of data.
 • Processes involving payment or verification should always be handled securely to avoid fraud or data leaks.
 
+<br>
 *3.2.5 Software Quality Attributes*
 • The system should be easy to use, allowing users to navigate smoothly without needing special training. 
 • The goal is to maintain at least 90% user satisfaction based on feedback and testing.
 • It should also be reliable, with a minimum 99.99% uptime, ensuring users can access the platform anytime.
 • The software design must support easy maintenance and updates, allowing improvements or fixes without disturbing ongoing operations.
 • It should also be compatible across different browsers and devices — including desktops, tablets, and smartphones — for a consistent experience.
+
+<br>
