@@ -1,10 +1,10 @@
-*General:*
+*1. General:*
 All kind of names (attributes, class, contants, method, etc.) should have meaningful and descriptive names.
 • Not Var1, Var2
 • It should be price, size
 
 <br>
-*Variable Name:*
+*2. Variable Name:*
 Variable name should follow camel casing. 
 *“camelCasing”*.
 
@@ -13,7 +13,7 @@ Example:
 • productPrice
 
 <br>
-*Constants Name:*
+*3. Constants Name:*
 Constants wil be written in all capital letters with underscores separating words.
 
 Examples:
@@ -22,7 +22,7 @@ Examples:
 • MAX_LIMIT
 
 <br>
-*Method/Function Name:*
+*4. Method/Function Name:*
 Method name should be written in lower case. For multiple word it should be
 in “*lower_case_with_underscores*”. (*Snake casing*)
 
@@ -30,20 +30,20 @@ Example:
 • function get_password()
 
 <br>
-*Class Name:*
+*5. Class Name:*
 Class names should normally use the Pascal Casing convention.
 
 Example:
 • class MyClass:
 
 <br>
-*File naming:*
+*6. File naming:*
 Files should be named by using snake case.
 
 Example:
 • search_products.php
 
 <br>
-*Indentation:*
+*7. Indentation:*
 Use 4 spaces per indentation level.
 
