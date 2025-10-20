@@ -379,11 +379,36 @@ As a user, I want to add, view, and manage T-shirts in my shopping cart so that 
 • The user can proceed to checkout directly from the cart page.
 
 *Failure:* 
-• If the user tries to add a product that is out of stock, the system shows a message like “This item is currently unavailable.”
+•If elements don’t respond, suggest refreshing the page.If the user tries to add a product that is out of stock, the system shows a message like “This item is currently unavailable.”
 • If the server or database fails while adding or updating the cart, the user is shown “We couldn’t update your cart. Please try again.”
 • If product information (like price or stock) changes while the item is in the cart, the cart automatically updates and informs the user before checkout.
 
 <br>
+
+*3.1.7 Navigation Bar (Navbar)*
+As a user, I want a navigation bar to easily move between pages (Home, Products, About, Contact) so that I can access any section quickly.
+
+*Success:*
+ •Navbar appears on every page and works on all devices.
+ •Clicking any link redirects to the correct page.
+ •Active link is highlighted.
+ •Collapsible/hamburger menu works on mobile.
+
+*Failure:*
+  •If a link or page fails to load, show “Page not found.”
+  •If the navbar doesn’t load, prompt the user to refresh.
+<br>
+*3.1.8  Home Page*
+As a user, I want a simple and attractive home page showing key site info and featured items so I can easily explore what the website offers.
+
+*Success:*
+ •Home page loads quickly with banners and main sections.
+ •Buttons and links (e.g., “Shop Now,” “Learn More”) work correctly.
+ •Layout adjusts well to all screen sizes.
+
+*Failure:*
+ •If content fails to load, show placeholders or “Unable to load content.”
+ •If elements don’t respond, suggest refreshing the page.
 <br>
 *3.2 Non-Functional Requirements*
 
