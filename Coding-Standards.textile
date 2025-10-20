@@ -3,7 +3,7 @@ All kind of names (attributes, class, contants, method, etc.) should have meanin
 • Not Var1, Var2
 • It should be price, size
 
-**Variable Name:**
+*Variable Name:*
 Variable name should follow camel casing. 
 “camelCasing”.
 
@@ -11,13 +11,12 @@ Example:
 • totalStudents
 • productPrice
 
-**Constants Name:**
+*Constants Name:*
 Constants wil be written in all capital letters with underscores separating words.
-
 Examples:
-• FINAL
-• TOTAL
-• MAX_LIMIT
+FINAL
+TOTAL
+MAX_LIMIT
 
 Method/Function Name:
 Method name should be written in lower case. For multiple word it should be
