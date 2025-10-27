@@ -19,7 +19,7 @@
 
 ## Introduction
 
-### What is ApiGen?
+** What is ApiGen?**
 
 ApiGen is a powerful documentation generator for PHP code. It creates beautiful, searchable HTML documentation from your source code and PHPDoc comments. Unlike PHPDocumentor, ApiGen is known for its modern interface, speed, and excellent support for namespaces and traits. Think of it as transforming your code comments into a professional documentation website.
 
