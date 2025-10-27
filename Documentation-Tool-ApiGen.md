@@ -452,15 +452,6 @@ generate-docs:
     - main
 ```
 
-### Publishing to GitHub Pages
-
-1. Go to repository **Settings** > **Pages**
-2. Source: Deploy from a branch
-3. Branch: `gh-pages` (created by GitHub Actions)
-4. Your docs will be at: `https://username.github.io/repo-name`
-
----
-
 ## Tips for Our Project
 
 1. **Don't commit generated docs** - Add `docs/api` to `.gitignore`. Generate docs as needed or use CI/CD.
