@@ -386,7 +386,7 @@ Garbage in, garbage out. If your PHPDoc comments are poor, the documentation wil
 **Configuration Learning Curve**
 Setting up the NEON or YAML config file might be unfamiliar at first.
 
-### Maintenance Overhead
+**Maintenance Overhead**
 Like any documentation tool, you need to keep comments updated when code changes.
 
 **Generated Files Size**
