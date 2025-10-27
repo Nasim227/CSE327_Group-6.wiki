@@ -27,11 +27,11 @@ ApiGen is a powerful documentation generator for PHP code. It creates beautiful,
 
 ## Installation
 
-### Requirements
+** Requirements**
 - PHP 7.4 or higher
 - Composer
 
-### For Our Project
+ **For Our Project**
 
 Install ApiGen via Composer (recommended):
 
@@ -45,7 +45,7 @@ Or install globally:
 composer global require apigen/apigen
 ```
 
-### Verify Installation
+** Verify Installation**
 
 ```bash
 vendor/bin/apigen --version
@@ -55,7 +55,7 @@ vendor/bin/apigen --version
 
 ## Configuration
 
-### Create Configuration File
+**Create Configuration File**
 
 Create an `apigen.neon` file in your project root:
 
@@ -72,7 +72,7 @@ parameters:
     charset: [UTF-8]
 ```
 
-### Alternative: YAML Configuration
+ **Alternative: YAML Configuration**
 
 You can also use `apigen.yaml`:
 
@@ -125,7 +125,7 @@ function addToCart($productId, $quantity) {
 
 ## Usage
 
-### 1. Writing Documentation
+ **1. Writing Documentation**
 
 Add comments above your classes, methods, and important variables:
 
@@ -190,25 +190,25 @@ class ProductController {
 
 ## Generating Documentation
 
-### Using Configuration File
+ **Using Configuration File**
 
 ```bash
 vendor/bin/apigen generate
 ```
 
-### Without Configuration File
+ **Without Configuration File**
 
 ```bash
 vendor/bin/apigen generate src --destination docs/api --title "My Project API"
 ```
 
-### For Our eCommerce Project
+**For Our eCommerce Project**
 
 ```bash
 vendor/bin/apigen generate backend --destination docs/api --title "eCommerce Backend API"
 ```
 
-### Viewing Documentation
+ **Viewing Documentation**
 
 Open `docs/api/index.html` in your browser, or serve it locally:
 
@@ -222,7 +222,7 @@ Then visit: `http://localhost:8000`
 
 ## Examples
 
-### Controller Example
+ **Controller Example**
 
 ```php
 <?php
@@ -276,7 +276,7 @@ class AuthController {
 }
 ```
 
-### Model Example
+** Model Example**
 
 ```php
 <?php
@@ -326,7 +326,7 @@ class Product {
 }
 ```
 
-### Service Example
+ **Service Example**
 
 ```php
 <?php
@@ -358,45 +358,45 @@ class PaymentService {
 
 ## Advantages
 
-### Modern and Clean Interface
+ **Modern and Clean Interface**
 ApiGen generates beautiful, responsive documentation with a modern look that's easy to navigate.
 
-### Fast Generation
+ **Fast Generation**
 Processes large codebases quickly, making it ideal for bigger projects.
 
-### Excellent Namespace Support
+**Excellent Namespace Support**
 Handles modern PHP features like namespaces, traits, and interfaces better than older tools.
 
-### Search Functionality
+**Search Functionality**
 Built-in search makes it easy to find classes, methods, and functions instantly.
 
-### IDE Support
+** IDE Support**
 Works seamlessly with PHPDoc comments, so your IDE still provides hints and autocomplete.
 
-### GitHub Integration
+** GitHub Integration**
 Easy to publish generated docs to GitHub Pages for public access.
 
 ---
 
 ## Disadvantages
 
-### Requires Well-Written Comments
+** Requires Well-Written Comments**
 Garbage in, garbage out. If your PHPDoc comments are poor, the documentation will be too.
 
-### Configuration Learning Curve
+**Configuration Learning Curve**
 Setting up the NEON or YAML config file might be unfamiliar at first.
 
 ### Maintenance Overhead
 Like any documentation tool, you need to keep comments updated when code changes.
 
-### Generated Files Size
+**Generated Files Size**
 Documentation for large projects can create many HTML files, increasing repository size if committed.
 
 ---
 
 ## CI/CD Integration
 
-### GitHub Actions Example
+** GitHub Actions Example**
 
 Create `.github/workflows/docs.yml`:
 
@@ -431,7 +431,7 @@ jobs:
           publish_dir: ./docs/api
 ```
 
-### GitLab CI Example
+ **GitLab CI Example**
 
 Create `.gitlab-ci.yml`:
 
@@ -474,7 +474,7 @@ generate-docs:
 
 ## Troubleshooting
 
-### Documentation Not Generating
+ **Documentation Not Generating**
 
 **Problem:** No files created in destination folder
 
@@ -486,7 +486,7 @@ generate-docs:
    chmod -R 755 docs/
    ```
 
-### Classes Not Appearing
+** Classes Not Appearing**
 
 **Problem:** Some classes missing from documentation
 
@@ -495,7 +495,7 @@ generate-docs:
 2. Ensure classes have docblocks
 3. Verify namespace declarations
 
-### Broken Links
+ **Broken Links**
 
 **Problem:** Internal links not working
 
@@ -504,7 +504,7 @@ generate-docs:
 2. Check class/method names match exactly
 3. Rebuild documentation completely
 
-### Common Questions
+** Common Questions**
 
 **Q: Should I commit generated docs?**  
 A: No, add `docs/api` to `.gitignore`. Generate via CI/CD or locally as needed.
@@ -535,27 +535,27 @@ A: On every push to main branch (via CI/CD) or before releases.
 
 ## Quick Reference Commands
 
-### Installation
+ **Installation**
 ```bash
 composer require --dev apigen/apigen
 ```
 
-### Basic Generation
+** Basic Generation**
 ```bash
 vendor/bin/apigen generate src --destination docs
 ```
 
-### With Config File
+** With Config File**
 ```bash
 vendor/bin/apigen generate
 ```
 
-### View Documentation Locally
+**View Documentation Locally**
 ```bash
 php -S localhost:8000 -t docs/api
 ```
 
-### Check Version
+**Check Version**
 ```bash
 [apigen.pdf](https://github.com/user-attachments/files/23173503/apigen.pdf)
 
