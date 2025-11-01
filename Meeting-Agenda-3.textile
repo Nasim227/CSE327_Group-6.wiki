@@ -3,7 +3,7 @@ Date/Location: 01-November-2025 at 10:15 in Discord channel
 
 *Information Updates/Reminders*
 ===================================
-* The next 3-4, we need to finish our SDS
+* The next 3-4 days, we need to finish our SDS
 * The SDS (Software Design Specification) document consists of 4 main parts:
 #  Use Case Description
 #  Use Case Diagram
