@@ -4,10 +4,10 @@ Date/Location: 01-November-2025 at 10:15 in Discord channel
 *Information Updates/Reminders*
 * The next 3-4 days, we need to finish our SDS
 * The SDS (Software Design Specification) document consists of 4 main parts:
-#  Use Case Description
-#  Use Case Diagram
-#  UI Design sample image
-#  Class Diagram
+1. Use Case Description
+2. Use Case Diagram
+3. UI Design sample image
+4. Class Diagram
 
 * All discussions, references, and drafts should be shared in the Discord channel.
 
