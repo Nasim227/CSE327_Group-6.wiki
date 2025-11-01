@@ -1,4 +1,4 @@
-Date/Location: 1st-November-2025 at 10:30 in Discord channel
+Date/Location: 25-October-2025 at 10:30 in Discord channel
 
 **Information Updates/Reminders**
 =============================
