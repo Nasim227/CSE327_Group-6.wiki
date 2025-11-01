@@ -8,7 +8,7 @@ Start Time: 10:30, End Time: 11:00
 • Understand the parts of SDS
  
 *Actions*
-
+======= 
 | Action | Allocated team member(s) | Deadline |
 | --- | --- | --- |
 | Documentation tool finalize |	Makki, Sadman | 05/11/2025 |
