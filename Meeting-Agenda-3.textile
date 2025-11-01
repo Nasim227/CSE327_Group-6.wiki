@@ -1,0 +1,24 @@
+*Meeting Agenda*
+Date/Location: 01-November-2025 at 10:15 in Discord channel
+
+*Information Updates/Reminders*
+===================================
+* The next 3-4, we need to finish our SDS
+* The SDS (Software Design Specification) document consists of 4 main parts:
+#  Use Case Description
+#  Use Case Diagram
+#  UI Design sample image
+#  Class Diagram
+
+* All discussions, references, and drafts should be shared in the Discord channel.
+
+*Decisions Needed*
+=====================
+* Decide who will work on each SDS part (Use Case, Use Case Diagram, UI Design, Class Diagram).
+* Decide on the e-commerce website we will use as UI design inspiration.
+
+
+General Items
+==================
+* Update Trello board to track SDS progress.
+* Assign UI design research task — who will analyze the e-commerce site.
