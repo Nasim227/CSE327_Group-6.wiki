@@ -7,6 +7,7 @@ Start Time: 10:15, End Time: 11:20
 * The team selected an e-commerce website as the UI design inspiration.
 * The Trello board will be updated to track SDS progress.
 * A team member is assigned to research the chosen e-commerce site’s UI design.
+
 *Actions*
 
 | Action | Allocated team member(s) | Deadline |
