@@ -1,0 +1,16 @@
+Date/Location: 01-11-2025 
+Discord Attendees: Md. Nasim Ahmed(Nasim), Makki Ammer Sakib(Makki), Fahim Muntasir(Fahim), Sadman Zaman(Sadman)
+Start Time: 10:15, End Time: 11:20
+
+Decisions
+* Each SDS part (Use Case, Use Case Diagram, UI Design, Class Diagram) is assigned to specific team members.
+* The team selected an e-commerce website as the UI design inspiration.
+* The Trello board will be updated to track SDS progress.
+* A team member is assigned to research the chosen e-commerce site’s UI design.
+Actions
+| Action | Allocated team member(s) | Deadline |
+| use case | Nasim, Makki, Sadman, Fahim | 03/11/2025 |
+| UI design sample | Nasim, Makki, Sadman, Fahim | 03/11/2025 |
+| Use Case Diagram| Nasim , Fahim | 04/11/2025 |
+| Class Diagram| Makki, Sadman | 04/11/2025 |
+| Database schema| Nasim | 03/11/2025 |
