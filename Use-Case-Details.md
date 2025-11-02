@@ -1,6 +1,8 @@
 # Use Case Details
+---
 
-**Sign up**
+## Sign up
+
 
 **Title:** Sign up
 
@@ -51,7 +53,7 @@
 
 ---
 
-**Login**
+## Login
 
 **Title:** Login
 
