@@ -163,31 +163,37 @@ If the session creation process fails due to technical reasons, the system displ
 2. User can interact with all home page elements and navigate to other sections smoothly.
 
 ---
-**7. Title : **Show Products
-**Actor: User
-Scenario:
-The user navigates to the product listing page.
-The system loads all available T-shirt products from the database.
-Each product is displayed with its image, name, price, and short description.
-The user can click on any product to view detailed information such as size, color, and stock availability.
+**7. Title :** Show Products
+
+**Actor:** User
+
+**Scenario:**
+1. The user navigates to the product listing page.
+2. The system loads all available T-shirt products from the database.
+3. Each product is displayed with its image, name, price, and short description.
+4. The user can click on any product to view detailed information such as size, color, and stock availability.
 
 **Exceptions :**
 • Page is not found/loaded.
 • Database is not connected.
 • Product data (image, price, or description) is missing.
+
 **Preconditions :**
 • The user is on the home or product listing page.
 • The database connection is active.
+
 Postconditions:
 • All available T-shirts are displayed with their details.
 • If no T-shirts are available, a message “No products found” is shown.
 • If product information is missing, a default placeholder and message are displayed.
 • The user can click any product to view its full details.
 
-
 ---
-8. Title: Shopping Cart
-Actor: User
+
+**8. Title:** Shopping Cart
+
+**Actor:** User
+
 **Scenario :**
 The user clicks “Add to Cart” on a T-shirt product.
 The system adds the selected product to the cart or updates its quantity if it already exists.
@@ -197,16 +203,19 @@ The user can modify quantities or remove products.
 The total price updates automatically as changes occur.
 If the cart is empty, the system displays “Your cart is empty.”
 The user can proceed to checkout from the cart page.
+
 **Exceptions :**
-•	The product is out of stock (“This item is currently unavailable”).
-•	Product details (price or stock) change while in cart — system updates cart and notifies user.
-•	Page or cart data fails to load — system suggests refreshing.
+• The product is out of stock (“This item is currently unavailable”).
+• Product details (price or stock) change while in cart — system updates cart and notifies user.
+• Page or cart data fails to load — system suggests refreshing.
+
 **Preconditions :**
-•	The user is logged in or session is active.
-•	The database connection is established.
-•	At least one product exists in the catalog.
+• The user is logged in or session is active.
+• The database connection is established.
+• At least one product exists in the catalog.
+
 **Postconditions :**
-•	Product(s) are successfully added or updated in the shopping cart.
-•	The cart reflects real-time updates in price and quantity.
-•	The user can manage items or proceed to checkout.
-•	Appropriate messages are displayed for errors or empty states.
+• Product(s) are successfully added or updated in the shopping cart.
+• The cart reflects real-time updates in price and quantity.
+• The user can manage items or proceed to checkout.
+• Appropriate messages are displayed for errors or empty states.
