@@ -61,10 +61,6 @@ If the session creation process fails due to technical reasons, the system displ
 
 ---
 
-
-<br>
-<br>
-
 **3. Title :** Search Products
 
 **Actor :** User
@@ -93,8 +89,8 @@ If the session creation process fails due to technical reasons, the system displ
 3. User can click on product and see details.
 4. If database is not connected an error message is shown.
 
+---
 
-<br><br>
 **4. Title :** Filter Products
 
 **Actor :** User
@@ -119,7 +115,7 @@ If the session creation process fails due to technical reasons, the system displ
 3. User can click on product and see details.
 4. If database is not connected an error message is shown.
 
-<br><br>
+---
 
 **5. Title:** Navigation Bar
 
@@ -149,7 +145,8 @@ If the session creation process fails due to technical reasons, the system displ
 1. The selected page loads successfully.
 2. The navigation bar remains visible and functional on all pages.
 
-<br><br>
+---
+
 **6. Title:** Home Page
 
 **Actor:** User
@@ -178,4 +175,4 @@ If the session creation process fails due to technical reasons, the system displ
 1. The home page displays successfully with all content visible.
 2. User can interact with all home page elements and navigate to other sections smoothly.
 
-<br><br>
+---
