@@ -124,7 +124,7 @@ If the session creation process fails due to technical reasons, the system displ
 
 <br><br>
 
-**5.Title:** Navigation Bar
+**5. Title:** Navigation Bar
 
 **Actor:** User
 
@@ -151,5 +151,34 @@ If the session creation process fails due to technical reasons, the system displ
 
 1. The selected page loads successfully.
 2. The navigation bar remains visible and functional on all pages.
+
+<br><br>
+**6. Title:** Home Page
+
+**Actor:** User
+
+**Scenario:**
+
+1. User clicks Home from the navigation bar or directly visits the website URL.
+2. The system loads the home page containing the banner, featured products, and key sections.
+3. User scrolls through banners and featured items.
+4. User can click on any product or button like Shop Now or Learn More to view more details.
+5. The page layout adjusts automatically to different screen sizes.
+
+**Exception:**
+
+1. If banners or featured products fail to load, placeholders or fallback messages appear.
+2. If the page takes too long to load, a “Please wait” message is displayed.
+3. If any link or button fails, the system advises the user to refresh the page.
+
+**Precondition:**
+
+1. User has a stable internet connection.
+2. Browser supports JavaScript and responsive design.
+
+**Postcondition:**
+
+1. The home page displays successfully with all content visible.
+2. User can interact with all home page elements and navigate to other sections smoothly.
 
 <br><br>
