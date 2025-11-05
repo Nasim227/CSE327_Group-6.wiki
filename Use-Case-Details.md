@@ -114,16 +114,17 @@
 3. User may apply multiple filters simultaneously to refine the results.
 4. User can click the “Clear Filters” option to remove all filters and return to the full product list.
 
+<br>
 **Exceptions :**
 1. Page is not found/loaded.
 2. Database is not connected.
 
-
+<br>
 **Preconditions :**
 1. The user is on the product listing page.
 2. Database is connected to the page.
 
-
+<br>
 **Postconditions :**
 1. Products are filterd and shown accordingly.
 2. If no matching products are found after using the filters a **“No products found”** is shown.
