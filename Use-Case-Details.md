@@ -1,6 +1,3 @@
-# Use Case Details
----
-
 **1. Title :** Signup 
 
 **Actor:** Customer (New User)  
