@@ -101,42 +101,33 @@
 2.  **Unsuccessful:** User remains on the login page (see Alternative Flows).
 3.  **Exception:** User is prompted to try again (see Exception).
 
+<br>
+<br>
 
-**Title:** Filter Products
-**Actor:** User
-**Description:**
-User wants to filter products based on specific criteria such as category, price range, and brand to quickly find items that match their preferences and budget.
+**Title :** Filter Products
 
-**Preconditions:**
+**Actor :** User
 
-The user is on the product listing page.
+**Scenario :**
 
-The system has already loaded the product list and available filter options (categories, brands, and price ranges).
+1. User selects one or more filter options (e.g., category, price range, brand).
+2. System dynamically updates the product list to show only the products matching the selected criteria.
+3. User may apply multiple filters simultaneously to refine the results.
+4. User can click the “Clear Filters” option to remove all filters and return to the full product list.
 
-Main Flow (Success Scenario):
+**Exceptions :**
 
-The user selects one or more filter options (e.g., category, price range, brand).
+1. Page is not found/loaded.
+2. Database is not connected.
 
-The system dynamically updates the product list to show only the products matching the selected criteria.
 
-The user may apply multiple filters simultaneously to refine the results.
+**Preconditions :**
 
-The user can click the “Clear Filters” option to remove all filters and return to the full product list.
+1. The user is on the product listing page.
+2. Database is connected to the page.
 
-Alternative Flow (Failure Scenarios):
 
-A1: No Matching Products
+**Postconditions :**
 
-Condition: No products meet the selected filter criteria.
-
-Action: The system displays a “No products found” message and provides an option to adjust or clear filters.
-
-A2: Filter Load Failure
-
-Condition: Filters fail to load due to a network or system issue.
-
-Action: The system displays an error message notifying the user of the issue and suggests trying again later.
-
-Postconditions:
-
-The system displays the list of filtered products based on the user’s selections, or an appropriate message if no matches are found.
+1. Products are filterd and shown accordingly.
+2. If no matching products are found after using the filters a **“No products found”** is shown.
