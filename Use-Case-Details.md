@@ -104,30 +104,26 @@
 <br>
 <br>
 
-**Title :** Filter Products
+**3. Title :** Filter Products
 
 **Actor :** User
 
 **Scenario :**
-
 1. User selects one or more filter options (e.g., category, price range, brand).
 2. System dynamically updates the product list to show only the products matching the selected criteria.
 3. User may apply multiple filters simultaneously to refine the results.
 4. User can click the “Clear Filters” option to remove all filters and return to the full product list.
 
 **Exceptions :**
-
 1. Page is not found/loaded.
 2. Database is not connected.
 
 
 **Preconditions :**
-
 1. The user is on the product listing page.
 2. Database is connected to the page.
 
 
 **Postconditions :**
-
 1. Products are filterd and shown accordingly.
 2. If no matching products are found after using the filters a **“No products found”** is shown.
