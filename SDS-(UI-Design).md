@@ -12,7 +12,7 @@
 **Login**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c81e387d-e00c-4a34-8cf4-4be7af7bdbec" 
+  <img src="https://github.com/user-attachments/assets/9dc9330e-c4e0-434d-bf1e-927e3fd07b82"
        alt="CMS Login UI" 
        width="70%">
 
