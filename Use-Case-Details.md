@@ -103,8 +103,36 @@
 
 <br>
 <br>
+**3. Title :** Search Products
+**Actor :** User
 
-**3. Title :** Filter Products
+**Scenario :**
+
+1. The user enters one or more keywords in the search bar.
+2. After the entry user is to redirected to a page where products are shown according to users search entry.
+3. The product list updates in real time to reflect relevant results.
+
+4. The user selects a product from the search results to view its details page.
+
+
+**Exceptions :**
+1. Page is not found/loaded.
+2. Database is not connected.
+
+**Preconditions :**
+
+1. The user is on the product listing or home page.
+2. Database is connected to the page.
+
+**Postconditions :**
+1. Products are shown according to search result.
+2. If no matching products are found a **“No products found”** is shown.
+3. User can click on product and see details.
+4. If database is not connected an error message is shown.
+
+
+<br><br>
+**4. Title :** Filter Products
 
 **Actor :** User
 
@@ -125,5 +153,7 @@
 **Postconditions :**
 1. Products are filterd and shown accordingly.
 2. If no matching products are found after using the filters a **“No products found”** is shown.
+3. User can click on product and see details.
+4. If database is not connected an error message is shown.
 
 <br><br>
