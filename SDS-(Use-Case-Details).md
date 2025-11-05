@@ -66,20 +66,15 @@ If the session creation process fails due to technical reasons, the system displ
 **Actor :** User
 
 **Scenario :**
-
 1. The user enters one or more keywords in the search bar.
 2. After the entry user is to redirected to a page where products are shown according to users search entry.
 3. The product list updates in real time to reflect relevant results.
-
-4. The user selects a product from the search results to view its details page.
-
 
 **Exceptions :**
 1. Page is not found/loaded.
 2. Database is not connected.
 
 **Preconditions :**
-
 1. The user is on the product listing or home page.
 2. Database is connected to the page.
 
@@ -122,7 +117,6 @@ If the session creation process fails due to technical reasons, the system displ
 **Actor:** User
 
 **Scenario:**
-
 1. User opens the website and sees the navigation bar at the top of the page.
 2. User clicks on a menu option such as Home, Products, Categories, About, or Contact.
 3. The system redirects the user to the selected page immediately.
@@ -130,18 +124,15 @@ If the session creation process fails due to technical reasons, the system displ
 5. On smaller screens, the navigation bar collapses into a hamburger menu that expands when clicked.
 
 **Exception:**
-
 1. If a page link is broken, the system displays a “Page not found” message.
 2. If the navigation bar fails to load, the user is prompted to refresh the page.
 3. Network delay may cause slow response when switching pages.
 
 **Precondition:**
-
 1. User must have an internet connection.
 2. Website must be properly hosted and responsive.
 
 **Postcondition:**
-
 1. The selected page loads successfully.
 2. The navigation bar remains visible and functional on all pages.
 
@@ -152,7 +143,6 @@ If the session creation process fails due to technical reasons, the system displ
 **Actor:** User
 
 **Scenario:**
-
 1. User clicks Home from the navigation bar or directly visits the website URL.
 2. The system loads the home page containing the banner, featured products, and key sections.
 3. User scrolls through banners and featured items.
@@ -160,18 +150,15 @@ If the session creation process fails due to technical reasons, the system displ
 5. The page layout adjusts automatically to different screen sizes.
 
 **Exception:**
-
 1. If banners or featured products fail to load, placeholders or fallback messages appear.
 2. If the page takes too long to load, a “Please wait” message is displayed.
 3. If any link or button fails, the system advises the user to refresh the page.
 
 **Precondition:**
-
 1. User has a stable internet connection.
 2. Browser supports JavaScript and responsive design.
 
 **Postcondition:**
-
 1. The home page displays successfully with all content visible.
 2. User can interact with all home page elements and navigate to other sections smoothly.
 
