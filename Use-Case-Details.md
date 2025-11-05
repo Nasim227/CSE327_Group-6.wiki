@@ -124,38 +124,32 @@ If the session creation process fails due to technical reasons, the system displ
 
 <br><br>
 
-5.Title: Navigation Bar
+**5.Title:** Navigation Bar
 
-Actor: User
+**Actor:** User
 
-Scenario:
+**Scenario:**
 
-User opens the website and sees the navigation bar at the top of the page.
+1. User opens the website and sees the navigation bar at the top of the page.
+2. User clicks on a menu option such as Home, Products, Categories, About, or Contact.
+3. The system redirects the user to the selected page immediately.
+4. The active page link is highlighted to indicate the current section.
+5. On smaller screens, the navigation bar collapses into a hamburger menu that expands when clicked.
 
-User clicks on a menu option such as Home, Products, Categories, About, or Contact.
+**Exception:**
 
-The system redirects the user to the selected page immediately.
+1. If a page link is broken, the system displays a “Page not found” message.
+2. If the navigation bar fails to load, the user is prompted to refresh the page.
+3. Network delay may cause slow response when switching pages.
 
-The active page link is highlighted to indicate the current section.
+**Precondition:**
 
-On smaller screens, the navigation bar collapses into a hamburger menu that expands when clicked.
+1. User must have an internet connection.
+2. Website must be properly hosted and responsive.
 
-Exception:
+**Postcondition:**
 
-If a page link is broken, the system displays a “Page not found” message.
+1. The selected page loads successfully.
+2. The navigation bar remains visible and functional on all pages.
 
-If the navigation bar fails to load, the user is prompted to refresh the page.
-
-Network delay may cause slow response when switching pages.
-
-Precondition:
-
-User must have an internet connection.
-
-Website must be properly hosted and responsive.
-
-Postcondition:
-
-The selected page loads successfully.
-
-The navigation bar remains visible and functional on all pages.
+<br><br>
