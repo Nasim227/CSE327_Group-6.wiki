@@ -1,105 +1,69 @@
 # Use Case Details
 ---
 
-## Sign up
+**1. Title :** Signup 
 
+**Actor:** Customer (New User)  
 
-**Title:** Sign up
+**Scenario:**  
+A new visitor creates an account to gain access to personalized features and purchasing capabilities.  
+The user navigates to the registration page, fills in required details such as name, email, password, phone, and address, and submits the form.  
+The system validates all inputs, checks if the email is unique, hashes the password for security, and creates a new account.  
+If registration is successful, a confirmation message is displayed, and the user is redirected to the login page.  
 
-**Actor:** Customer (New User)
+If any validation errors occur, the system provides clear error messages so the user can correct them and resubmit.  
+If the email already exists, the user is prompted to log in instead.  
+In rare cases where a database or server error occurs, the system notifies the user to try again later while logging the issue for admin review.  
 
-**Description:** A new visitor creates an account to access personalized features and make purchases.
+**Preconditions:**  
+• User must have internet connectivity  
+• User must have a valid email address  
+• User is not already registered  
 
-**Precondition:**
-* User must have internet connectivity
-* User must have a valid email address
-* User is not already registered
+**Postconditions:**  
+• A new user account is created and stored securely in the database  
+• User can now log in using the registered credentials  
+• Registration event is logged in the system  
 
-**Scenario (Main Flow):**
-1.  User navigates to the registration (Sign Up) page.
-2.  System displays the registration form.
-3.  User enters required information (First Name, Last Name, Email address, Password).
-4.  User optionally ticks the checkbox to "receive emails about our products, content updates, exclusive releases and more."
-5.  User submits the form by clicking "CREATE ACCOUNT".
-6.  System validates input data (e.g., email format, password strength).
-7.  System checks if the email is unique.
-8.  System creates a new user account with a hashed password, storing the marketing email preference.
-9.  System creates a user session.
-10. System displays a success message.
-11. System redirects the user to their account dashboard (now logged in).
-
-**Alternative Flows:**
-* **AF1: Email Already Exists**
-    1.  At step 7, if the email is already registered:
-    2.  System displays an error message "Email already registered."
-    3.  System highlights the email field.
-    4.  User remains on the registration page (flow returns to step 3).
-* **AF2: Invalid Input**
-    1.  At step 6, if validation fails (e.g., password too weak, email invalid):
-    2.  System displays specific error messages for each invalid field.
-    3.  User corrects the information.
-    4.  Flow continues from step 5.
-
-**Exception:**
-1.  **Server Error:** At step 8, if the database operation fails:
-    * System displays a generic error message "An error occurred. Please try again later."
-    * System logs the error for administrator review.
-    * User is prompted to try again.
-
-**Post condition:**
-1.  **Successful:** New user account is created in the database, user session is active, and user can access authenticated features.
-2.  **Unsuccessful:** User remains on the registration page (see Alternative Flows).
-3.  **Exception:** User is prompted to try again (see Exception).
+**Exceptions:**  
+• Email already registered — user prompted to log in  
+• Invalid or missing input fields — system requests correction  
+• Server or database error — registration temporarily unavailable  
 
 ---
 
-## Login
+**2. Title :** Login
 
-**Title:** Login
+**Actor:** Customer, Administrator  
 
-**Actor:** Customer, Administrator
+**Scenario:**  
+A registered user (customer or admin) authenticates to access their account and system features.  
+The user visits the login page, enters their registered email and password, and optionally checks “Remember Me” for persistent login.  
+The system validates the input format, verifies credentials against the database, and creates a session upon successful authentication.  
+If “Remember Me” is enabled, a secure token is generated for automatic login on future visits.  
+Once authenticated, users are redirected to the appropriate dashboard (customer or admin) based on their role.  
 
-**Description:** A registered user authenticates to access their account and system features.
+If the credentials are incorrect, the system displays “Invalid email or password” and logs the failed attempt for security monitoring.  
+If the account has been suspended or locked, the user is informed and cannot proceed.  
+If the session creation process fails due to technical reasons, the system displays an appropriate error and suggests retrying later.  
 
-**Precondition:**
-* User must have a registered account
-* User must have internet connectivity
-* User is not already logged in
+**Preconditions:**  
+• User must already be registered  
+• User must have internet connectivity  
+• User is not currently logged in  
 
-**Scenario (Main Flow):**
-1.  User navigates to login page.
-2.  System displays login form.
-3.  User enters email and password.
-4.  User optionally checks "Remember Me".
-5.  User submits credentials.
-6.  System validates input format.
-7.  System verifies credentials against database.
-8.  System creates user session.
-9.  If "Remember Me" selected, system creates persistent token.
-10. System redirects to appropriate dashboard (customer/admin).
+**Postconditions:**  
+• A valid session is created and user gains access to authenticated features  
+• Login event is logged for audit and security  
+• System maintains correct user role and dashboard access  
 
-**Alternative Flows:**
-* **AF1: Invalid Credentials**
-    1.  At step 7, if credentials don't match:
-    2.  System displays "Invalid email or password".
-    3.  User remains on login page.
-    4.  Login attempt is logged.
-    5.  Flow returns to step 3.
-* **AF2: Account Locked**
-    1.  At step 7, if account is suspended:
-    2.  System displays "Account suspended. Contact support."
-    3.  User cannot proceed.
+**Exceptions:**  
+• Invalid credentials — system denies access and logs attempt  
+• Account locked or suspended — user cannot log in  
+• Session creation or token failure — user prompted to retry  
 
-**Exception:**
-1.  **Session Creation Failure:** At step 8, if session cannot be created:
-    * System displays technical error message.
-    * User is prompted to try again.
-    * Error is logged for administrator.
+---
 
-**Post condition:**
-1.  **Successful:** User session is active, user has access to authenticated features, and the login event is logged.
-2.  **Unsuccessful:** User remains on the login page (see Alternative Flows).
-3.  **Exception:** User is prompted to try again (see Exception).
 
 <br>
 <br>
