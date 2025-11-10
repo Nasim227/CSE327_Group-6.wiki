@@ -1,5 +1,3 @@
-## **Architecture Pattern Selection**
-
 In our project, we studied four common software architecture patterns before deciding which one best fits our website. The four patterns are **MVC**, **ECB**, **CQRS**, and **Layered Hybrid**.
 
 ---
