@@ -70,9 +70,9 @@ We decided to use **MVC (Model–View–Controller)** because:
 ---
 ## MVC
 <img width="1008" height="622" alt="image" src="https://github.com/user-attachments/assets/a1d73bf2-17c0-4fb6-ab14-1126716fb914" />
-* Model: It is worth stating that the Model stands as the data layer for the application. It is directly involved in managing the data as well as the control of the application’s logic and rules.
-* View: The View is in the presentation tier. It plays a role of presenting the information given by the Model to the user and transferring the user commands to the Controller. The View is used to display the data to the user in a readable and manageable way using the interface created by the Controller.
-* Controller: The Controller CE works in the middle between the Model and the View. It takes the input from the View, sometimes modifies it with the help of the Model, and sends it back to the View. the results back to the View
+* Model: It is worth stating that the Model stands as the data layer for the application. It is directly involved in managing the data as well as the control of the application’s logic and rules. <br>
+* View: The View is in the presentation tier. It plays a role of presenting the information given by the Model to the user and transferring the user commands to the Controller. The View is used to display the data to the user in a readable and manageable way using the interface created by the Controller. <br>
+* Controller: The Controller CE works in the middle between the Model and the View. It takes the input from the View, sometimes modifies it with the help of the Model, and sends it back to the View. the results back to the View <br>
 ---
 ### **Final Decision**
 
