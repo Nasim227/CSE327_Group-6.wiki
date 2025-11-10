@@ -1,8 +1,6 @@
----
-
 ## **Architecture Pattern Selection**
 
-To complete our project, we studied four common software architecture patterns before deciding which one best fits our website. The four patterns are **MVC**, **ECB**, **CQRS**, and **Layered Hybrid**.
+In our project, we studied four common software architecture patterns before deciding which one best fits our website. The four patterns are **MVC**, **ECB**, **CQRS**, and **Layered Hybrid**.
 
 ---
 
@@ -24,10 +22,11 @@ This structure makes the code cleaner, easier to manage, and more organized. Lar
 **Idea:**
 The ECB pattern divides the system into three parts:
 
-* Mainly used for **system modeling** or desktop applications, not web apps.
-* Doesn’t fit Laravel’s structure; requires manual setup.
-* Adds unnecessary complexity for small projects..
-* This pattern is common in **object-oriented system design** and focuses more on system interactions than web presentation.
+* **Entity:** Represents the core business objects and data.
+* **Control:** Contains the application logic and manages how entities interact.
+* **Boundary:** Acts as an interface between the system and external users or systems.
+
+This pattern is common in **object-oriented system design** and focuses more on system interactions than web presentation.
 
 ---
 
@@ -38,10 +37,8 @@ CQRS separates how data is **read** and how it is **written**.
 
 * **Command:** Handles operations that modify data (like add, update, delete).
 * **Query:** Handles operations that read or retrieve data.
-**Why Not Use:**
-* Designed for **large-scale, high-traffic systems**.
-* Adds complexity with separate models/databases for read and write.
-* Overkill for a small-to-medium e-commerce website.
+
+This helps improve scalability and performance in **large systems** with heavy data operations, but it also increases complexity.
 
 ---
 
@@ -49,21 +46,28 @@ CQRS separates how data is **read** and how it is **written**.
 
 **Idea:**
 This pattern combines **Layered Architecture** with **MVC**. It separates the system into multiple layers such as presentation, business logic, and data access.
-It’s often used in **large-scale enterprise systems** 
-**Why Not Use:**
-* Suitable for **large enterprise systems** with multiple teams.
-* Adds extra layers and complexity for a small project.
-* Slows down development without providing significant benefits for our scale.
+It’s often used in **large-scale enterprise systems** where teams work on different layers independently.
+
+---
+
+## **Why We Are Not Using the Other Patterns**
+
+* **ECB:** Works well for system-level or embedded applications, but it’s not a common choice for typical web development with Laravel.
+* **CQRS:** Useful for large and data-heavy applications, but it adds unnecessary complexity for a small-to-medium website.
+* **Layered Hybrid:** Provides extra structure for very large systems, but for our project, it would make the setup more complicated than needed.
+
 ---
 
 ## **Why We Chose MVC**
+
+We decided to use **MVC (Model–View–Controller)** because:
+
 * Laravel is **natively built** on the MVC pattern.
 * It provides a **clean separation** between data, business logic, and presentation.
 * It’s **simple**, **easy to understand**, and **ideal for small to medium projects** like our e-commerce website.
 * It ensures the code is **organized, maintainable, and scalable** if we expand later.
 
 ---
-
 
 ### **Final Decision**
 
