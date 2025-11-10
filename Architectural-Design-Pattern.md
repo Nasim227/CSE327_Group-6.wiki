@@ -59,12 +59,14 @@ It’s often used in **large-scale enterprise systems** where teams work on diff
 ## **Why We Chose MVC**
 
 We decided to use **MVC (Model–View–Controller)** because:
-
+* Use MVC for website with many features and user interactions, like e-commerce sites. It helps organize code and manage complexity.
 * Laravel is **natively built** on the MVC pattern.
 * It provides a **clean separation** between data, business logic, and presentation.
 * It’s **simple**, **easy to understand**, and **ideal for small to medium projects** like our e-commerce website.
 * It ensures the code is **organized, maintainable, and scalable** if we expand later.
-
+* If the UI needs regular updates, MVC allows changes to the View without affecting the underlying logic.
+* If you want to reuse parts of my website in other projects, MVC's modular structure makes this easier.
+* MVC supports thorough testing, allowing you to test each component separately for better quality control
 ---
 
 ### **Final Decision**
