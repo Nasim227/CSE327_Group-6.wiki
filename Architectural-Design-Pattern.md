@@ -68,7 +68,13 @@ We decided to use **MVC (Model–View–Controller)** because:
 * If you want to reuse parts of my website in other projects, MVC's modular structure makes this easier.
 * MVC supports thorough testing, allowing you to test each component separately for better quality control
 ---
-
+##MVC
+<img width="1008" height="622" alt="image" src="https://github.com/user-attachments/assets/a1d73bf2-17c0-4fb6-ab14-1126716fb914" />
+<img width="1008" height="622" alt="image" src="https://github.com/user-attachments/assets/8d6902c0-4675-4f5a-b214-61dfd107276d" />
+* Model: It is worth stating that the Model stands as the data layer for the application. It is directly involved in managing the data as well as the control of the application’s logic and rules.
+* View: The View is in the presentation tier. It plays a role of presenting the information given by the Model to the user and transferring the user commands to the Controller. The View is used to display the data to the user in a readable and manageable way using the interface created by the Controller.
+* Controller: The Controller CE works in the middle between the Model and the View. It takes the input from the View, sometimes modifies it with the help of the Model, and sends it back to the View. the results back to the View
+---
 ### **Final Decision**
 
 > After analyzing ECB, CQRS, and Layered Hybrid, we decided to use **MVC**.
