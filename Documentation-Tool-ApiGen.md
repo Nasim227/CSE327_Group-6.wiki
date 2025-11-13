@@ -562,10 +562,5 @@ vendor/bin/apigen --version
 
 ---
 
-## Bottom Line
-
-ApiGen is perfect for modern PHP projects that use namespaces and contemporary PHP features. It generates professional documentation quickly and looks great out of the box. While it requires maintaining good PHPDoc comments, the payoff is comprehensive, searchable documentation that helps your team work more efficiently. 
-
-**Remember:** Documentation is only as good as the comments you write! Keep them updated, clear, and consistent.
 
 [apigen.pdf](https://github.com/user-attachments/files/23173503/apigen.pdf)
